@@ -3,7 +3,7 @@ Welcome to the 407-408-Bootstrap-Based-Theme-Modification-and-Creating-Sample-Ad
 
 **Contents of this Wiki Page:**
 
-* Project Description
+* 
 * Group Members
 * Literature Review
 * Project Work Plan
