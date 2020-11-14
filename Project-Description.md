@@ -1,4 +1,6 @@
 **Project Description**
+***
+
 The project aims to modify a bootsrap-based theme with all its components and to create a sample admin page. The project is primarily about understanding the bootstrap system, understanding bootstrap themes, researching theme documentation and modifying given components. It is based on coding a bootstrap based admin interface. By examining the "Vuexy" bootstrap theme to documentation given in the attachment, an admin screen and pages are expected to be created. These pages are expected to be fully operational in terms of data and content. The following of the pages it is expected to be modified and created as such;
 
 - Login Pages (Login, Register, Forgot Password, Reset Password)
