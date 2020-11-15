@@ -5,7 +5,7 @@ Welcome to the 407-408-Bootstrap-Based-Theme-Modification-and-Creating-Sample-Ad
 
 * [Project Description](https://github.com/ffunda/407-408-Bootstrap-Based-Theme-Modification-and-Creating-Sample-Admin-Page/wiki/Project-Description)
 * [Group Members](https://github.com/ffunda/407-408-Bootstrap-Based-Theme-Modification-and-Creating-Sample-Admin-Page/wiki/Group-Memberds)
-* Literature Review
+* [Literature-Review](https://github.com/ffunda/407-408-Bootstrap-Based-Theme-Modification-and-Creating-Sample-Admin-Page/wiki/Literature-Review)
 * Project Work Plan
 * Project Web Page
 * Software Requirements Specification (SRS) 
